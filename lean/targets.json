@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-004317-77E2-GaussImageAccumulationPointsForFiniteGroups",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a finite group $G$, define its Gauss value by\n\n$$\nf(G)=\\frac{\\sum_{H\\le G}|\\operatorname{Aut}(H)|}{|G|}.\n$$\n\nThe sum runs over all subgroups of $G$, including the trivial subgroup and $G$ itself. Here $\\operatorname{Aut}(H)$ is the full automorphism group of $H$. Let $I=\\{f(G): G\\text{ is a finite group}\\}$.\n\nDetermine all accumulation points of $I$ in the real subspace $[1,\\infty)$. Give an explicit set $A\\subseteq[1,\\infty)$ or an explicit criterion defining membership in $A$, and prove that for every $x\\in[1,\\infty)$,\n\n$$\nx\\in A\n\\quad\\Longleftrightarrow\\quad\n\\forall \\varepsilon>0,\\ \\exists y\\in I\\ \\text{such that}\\ 0<|y-x|<\\varepsilon.\n$$",
+          "title": "Accumulation points of the Gauss values of finite groups",
+          "value": "A complete classification would identify every real number that can be approached arbitrarily closely by Gauss values different from that number."
+        },
+        "zh": {
+          "statement": "对有限群 $G$，定义其 Gauss 指标为\n\n$$\nf(G)=\\frac{\\sum_{H\\le G}|\\operatorname{Aut}(H)|}{|G|}.\n$$\n\n求和遍历 $G$ 的所有子群，包括平凡子群和 $G$ 本身。这里 $\\operatorname{Aut}(H)$ 是 $H$ 的全自同构群。令 $I=\\{f(G): G\\text{ 为有限群}\\}$。\n\n确定 $I$ 在实数子空间 $[1,\\infty)$ 内的全部聚点。给出明确的集合 $A\\subseteq[1,\\infty)$ 或定义其成员的明确判据，并证明对每个 $x\\in[1,\\infty)$ 均有\n\n$$\nx\\in A\n\\quad\\Longleftrightarrow\\quad\n\\forall \\varepsilon>0,\\ \\exists y\\in I,\\ 0<|y-x|<\\varepsilon.\n$$",
+          "title": "有限群 Gauss 指标值域的聚点",
+          "value": "完整分类将刻画区间中哪些实数可以由异于该点的有限群 Gauss 指标值任意逼近。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Marius Tărnăuceanu"
+        ],
+        "locator": "Main clause of the final sentence of Remark Three dot Four on page ten. The function is defined in the introduction on page one.",
+        "path": "README.md",
+        "prior_credit": "Georgiana Fasolă and Marius Tărnăuceanu introduced the invariant. Marius Tărnăuceanu posed the accumulation point problem in the cited preprint. The Trureturing team proved the formula for a family of direct products of cyclic groups and used its limit to establish that three is an accumulation point.",
+        "revision": "d688dfa34f288ed8920eb6c42b6df70028438752",
+        "sha256": "47adab6cb45b547d806f7cc10a677f9a5373896deaad6daf72c6ad376dd00c2d"
+      },
+      "state": "preparing",
+      "target_digest": "eb30d73be9c205c2086cffe3f85e8ccc26fe1f90a5ebd44f3605d9f9b5a41d8d"
+    }
+  }
 }
